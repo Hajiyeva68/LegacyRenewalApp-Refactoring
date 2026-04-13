@@ -1,0 +1,10 @@
+namespace LegacyRenewalApp
+{
+    public class BaseAmountCalculator
+    {
+        public decimal Calculate(SubscriptionPlan plan, int seatCount)
+        {
+            return (plan.MonthlyPricePerSeat * seatCount * 12m) + plan.SetupFee;
+        }
+    }
+}

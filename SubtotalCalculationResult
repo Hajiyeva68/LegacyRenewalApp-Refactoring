@@ -1,0 +1,8 @@
+namespace LegacyRenewalApp
+{
+    public class SubtotalCalculationResult
+    {
+        public decimal SubtotalAfterDiscount { get; set; }
+        public string Notes { get; set; }
+    }
+}

@@ -1,0 +1,8 @@
+namespace LegacyRenewalApp
+{
+    public class TaxCalculationResult
+    {
+        public decimal TaxRate { get; set; }
+        public decimal TaxAmount { get; set; }
+    }
+}

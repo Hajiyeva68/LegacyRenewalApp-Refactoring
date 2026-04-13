@@ -1,0 +1,15 @@
+namespace LegacyRenewalApp
+{
+    public class RenewalInputNormalizer
+    {
+        public string NormalizePlanCode(string planCode)
+        {
+            return planCode.Trim().ToUpperInvariant();
+        }
+
+        public string NormalizePaymentMethod(string paymentMethod)
+        {
+            return paymentMethod.Trim().ToUpperInvariant();
+        }
+    }
+}

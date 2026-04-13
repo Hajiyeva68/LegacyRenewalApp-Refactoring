@@ -1,0 +1,8 @@
+namespace LegacyRenewalApp
+{
+    public class FinalAmountCalculationResult
+    {
+        public decimal FinalAmount { get; set; }
+        public string Notes { get; set; }
+    }
+}

@@ -1,0 +1,8 @@
+namespace LegacyRenewalApp
+{
+    public class PremiumSupportFeeCalculationResult
+    {
+        public decimal SupportFee { get; set; }
+        public string Notes { get; set; }
+    }
+}

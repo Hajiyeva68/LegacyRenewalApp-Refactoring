@@ -1,0 +1,15 @@
+using System;
+
+namespace LegacyRenewalApp
+{
+    public class CustomerEligibilityChecker
+    {
+        public void EnsureCanRenew(Customer customer)
+        {
+            if (!customer.IsActive)
+            {
+                throw new InvalidOperationException("Inactive customers cannot renew subscriptions");
+            }
+        }
+    }
+}

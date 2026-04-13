@@ -1,0 +1,26 @@
+namespace LegacyRenewalApp
+{
+    public class RenewalDataLoader
+    {
+        private readonly CustomerRepository _customerRepository;
+        private readonly SubscriptionPlanRepository _planRepository;
+
+        public RenewalDataLoader(
+            CustomerRepository customerRepository,
+            SubscriptionPlanRepository planRepository)
+        {
+            _customerRepository = customerRepository;
+            _planRepository = planRepository;
+        }
+
+        public Customer LoadCustomer(int customerId)
+        {
+            return _customerRepository.GetById(customerId);
+        }
+
+        public SubscriptionPlan LoadPlan(string normalizedPlanCode)
+        {
+            return _planRepository.GetByCode(normalizedPlanCode);
+        }
+    }
+}

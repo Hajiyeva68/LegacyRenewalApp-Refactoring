@@ -1,0 +1,22 @@
+namespace LegacyRenewalApp
+{
+    public class SubtotalCalculator
+    {
+        public SubtotalCalculationResult Calculate(decimal baseAmount, decimal discountAmount, string notes)
+        {
+            decimal subtotalAfterDiscount = baseAmount - discountAmount;
+
+            if (subtotalAfterDiscount < 300m)
+            {
+                subtotalAfterDiscount = 300m;
+                notes += "minimum discounted subtotal applied; ";
+            }
+
+            return new SubtotalCalculationResult
+            {
+                SubtotalAfterDiscount = subtotalAfterDiscount,
+                Notes = notes
+            };
+        }
+    }
+}

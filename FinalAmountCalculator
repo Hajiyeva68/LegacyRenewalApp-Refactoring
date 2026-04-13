@@ -1,0 +1,28 @@
+namespace LegacyRenewalApp
+{
+    public class FinalAmountCalculator
+    {
+        public FinalAmountCalculationResult Calculate(
+            decimal subtotalAfterDiscount,
+            decimal supportFee,
+            decimal paymentFee,
+            decimal taxAmount,
+            string notes)
+        {
+            decimal taxBase = subtotalAfterDiscount + supportFee + paymentFee;
+            decimal finalAmount = taxBase + taxAmount;
+
+            if (finalAmount < 500m)
+            {
+                finalAmount = 500m;
+                notes += "minimum invoice amount applied; ";
+            }
+
+            return new FinalAmountCalculationResult
+            {
+                FinalAmount = finalAmount,
+                Notes = notes
+            };
+        }
+    }
+}
